@@ -170,6 +170,4 @@ HA 配置和备份可能包含登录会话、成员信息和门锁记录，请�
 
 项目维护者为 **CH.e**。项目地址为 [mr-chhome/kaadas](https://github.com/mr-chhome/kaadas)。
 
-感谢 Hassbian 的 @starxxxw 提供思路，感谢 [MF-142/kaadas](https://github.com/MF-142/kaadas) 提供早期代码底稿，感谢 [Hassbian 社区教程](https://bbs.hassbian.com/thread-24121-1-1.html) 分享接入思路。
-
 Copyright © 2026 CH.e。第三方贡献及相关品牌标识的权利归各自权利人所有。

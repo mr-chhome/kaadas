@@ -170,6 +170,4 @@ Protect HA configuration and backups. They may contain session credentials, memb
 
 Maintained by **CH.e** at [mr-chhome/kaadas](https://github.com/mr-chhome/kaadas).
 
-Thanks to @starxxxw on Hassbian for the idea, [MF-142/kaadas](https://github.com/MF-142/kaadas) for the early code base and the [Hassbian community tutorial](https://bbs.hassbian.com/thread-24121-1-1.html) for sharing the integration approach.
-
 Copyright © 2026 CH.e. Third-party contributions and brand marks belong to their respective owners.
