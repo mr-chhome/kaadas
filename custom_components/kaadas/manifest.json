@@ -1,0 +1,20 @@
+{
+  "domain": "kaadas",
+  "name": "凯迪仕门锁",
+  "version": "2.1.4",
+  "config_flow": true,
+  "codeowners": [
+    "@mr-chhome"
+  ],
+  "dependencies": [
+    "http",
+    "frontend",
+    "panel_custom",
+    "persistent_notification"
+  ],
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "documentation": "https://github.com/mr-chhome/kaadas",
+  "issue_tracker": "https://github.com/mr-chhome/kaadas/issues"
+}
